@@ -1,0 +1,6 @@
+legal_env/
+dataset/
+models/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
